@@ -20,7 +20,7 @@
 * **官网：** [一分机场 - Register](https://xn--4gqx1hgtfdmt.com/#/register?code=wPdqtjRa)
 * **我的邀请码：** [https://xn--4gqx1hgtfdmt.com/#/register?code=wPdqtjRa](https://xn--4gqx1hgtfdmt.com/#/register?code=wPdqtjRa)
 * **行业地位：** **又一个元老**，**2 元一个月**，**很适合初学者**！线路是**直连**架构，不是顶级专线，晚高峰和特殊时期的稳定性会比专线弱一些；适合**预算有限、轻度使用、刚入门**的朋友。
-* **博客评测：** [{直连} 一分机场 低价直连机场](https://travisblog.qzz.io/article/yifen-review)
+* 🎁 最新优惠码与测速见博客评测：[{直连} 一分机场 低价直连机场](https://travisblog.qzz.io/article/yifen-review)
 
 ---
 
