@@ -12,7 +12,6 @@
 * **官方名称：** 一分机场
 * **官网：** [一分 - 官方注册](https://xn--4gqx1hgtfdmt.com/#/register?code=wPdqtjRa)
 * **邀请码：** [使用邀请码注册一分机场](https://go.travisbreaker34.dpdns.org/yifen)
-* **备用链接：** [一分 - 官网注册](https://xn--4gqx1hgtfdmt.com/#/register?code=wPdqtjRa)
 * **行业地位：** **又一个元老**，**2 元一个月**，**很适合初学者**！线路是**直连**架构，不是顶级专线，晚高峰和特殊时期的稳定性会比专线弱一些；适合**预算有限、轻度使用、刚入门**的朋友。
 * 🎁 最新优惠码与测速见博客评测：[{直连} 一分机场 低价直连机场](https://travisblog.qzz.io/article/yifen-review)
 
@@ -32,7 +31,7 @@
 ---
 
 ### 🚀 快速开始
-1. **[点击这里注册一分机场账号](https://xn--4gqx1hgtfdmt.com/#/register?code=wPdqtjRa)**
+1. **[点击这里注册一分机场账号](https://go.travisbreaker34.dpdns.org/yifen)**
 2. 根据您的设备下载对应客户端（Clash / Surge 等）。
 3. 导入订阅链接，享受极致专线体验！
 
